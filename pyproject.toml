@@ -35,6 +35,9 @@ addopts = [
     "--strict-markers",
     "--tb=short",
 ]
+markers = [
+    "network: tests that need network access; CI deselects them",
+]
 
 [tool.ruff]
 line-length = 100
